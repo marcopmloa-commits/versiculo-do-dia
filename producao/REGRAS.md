@@ -135,3 +135,7 @@ Aprendidas na revisão de 05/11/2026 do lote 015–024 (nota média ~7,4, veredi
 - Letra: no máximo até x=900 (os botões de perfil e curtir ficam à direita). Margens de 70 px à esquerda e 180 px à direita; verso que não cabe quebra em 2 linhas.
 - Logo "Ainda de Pé": em y=270, abaixo da barra de busca do TikTok.
 - Nada importante no rodapé (abaixo de y≈1540 fica a legenda do post).
+
+## Horários a partir de 2/12/2026 (teste, aprovado pelo dono em 1/12)
+- 3 por dia: **5h** (oração do dia), **16h** (melhor resultado em 24/11) e **20h** (BRT). Em UTC: 08:00, 19:00 e 23:00.
+- Letras: batida mais rápida (~165 BPM), primeira linha = versículo famoso ou frase "Se você…", refrão curto só 2 vezes, versos longos e corridos, voz grave sem coral.

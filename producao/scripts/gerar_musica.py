@@ -330,10 +330,12 @@ def gerar(cfg_path):
     if cfg.get("clipes_longos"):   # formato novo (23/11): poucos clipes 4K, cada um inteiro numa cena longa, sem cortes
         plano, t = [], 0.0
         for f in cfg["clipes_longos"]:
+            f, _, ini_c = f.partition("@")   # "arquivo.mp4@55" começa o clipe no segundo 55
+            ini_c = float(ini_c or 0.3)
             f = f if os.path.isabs(f) else os.path.join(RAIZ, f)
             d = float(sh("ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", f, capture_output=True, text=True).stdout)
             if t >= dur: break
-            usa = min(d - 0.6, dur - t + 0.1); plano.append(("px-" + os.path.splitext(os.path.basename(f))[0], f, 0.3, usa)); t += usa
+            usa = min(d - ini_c - 0.3, dur - t + 0.1); plano.append(("px-" + os.path.splitext(os.path.basename(f))[0], f, ini_c, usa)); t += usa
         if t < dur: raise SystemExit(f"clipes_longos cobrem só {t:.1f}s de {dur:.1f}s")
         fontes = [(v, f, "longo") for v, f, _, _ in plano]; segs = plano
     elif cfg.get("clipes_locais"):   # vídeos fornecidos pelo dono: corta cada um em pedaços de 1 cena, intercalados

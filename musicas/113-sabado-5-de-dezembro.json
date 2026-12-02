@@ -1,0 +1,206 @@
+{
+ "musica": "musicas/113-sabado-5-de-dezembro.mp3",
+ "trechos": [
+  [
+   1.1,
+   89.8
+  ]
+ ],
+ "referencia": "Ainda de Pé",
+ "titulo": "113-sabado-5-de-dezembro",
+ "so_letra": true,
+ "substituir": [
+  [
+   0.52,
+   5.12,
+   "Hoje é sábado, cinco de dezembro"
+  ],
+  [
+   5.12,
+   9.2,
+   "Hoje é sábado e eu começo em Ti"
+  ],
+  [
+   9.2,
+   16.2,
+   "Antes de qualquer descanso, eu vim Te agradecer aqui"
+  ],
+  [
+   17.76,
+   21.32,
+   "A semana foi corrida, mas Tu foi meu chão"
+  ],
+  [
+   21.32,
+   24.76,
+   "Cada dia que eu caí, Tu me estendeu a mão"
+  ],
+  [
+   24.76,
+   28.44,
+   "Obrigado pela casa, pelo sono, pelo pão"
+  ],
+  [
+   28.44,
+   32.0,
+   "Pelo abraço de quem amo, pela Tua proteção"
+  ],
+  [
+   32.0,
+   35.08,
+   "Hoje eu quero estar com quem Tu me deu"
+  ],
+  [
+   35.08,
+   38.62,
+   "Desligar o celular e lembrar quem é Teu"
+  ],
+  [
+   38.62,
+   41.94,
+   "Que a mesa seja cheia de riso e de paz"
+  ],
+  [
+   41.94,
+   45.62,
+   "Que a briga fique pra trás e o perdão venha mais"
+  ],
+  [
+   45.62,
+   49.18,
+   "Quem tá trabalhando hoje, Senhor, dá força e alegria"
+  ],
+  [
+   49.18,
+   52.38,
+   "Quem tá sozinho em casa, faz companhia"
+  ],
+  [
+   52.38,
+   56.02,
+   "Quem tá no hospital, visita esse quarto agora"
+  ],
+  [
+   56.02,
+   59.08,
+   "Quem tá longe de Ti, que volte sem demora"
+  ],
+  [
+   59.08,
+   62.82,
+   "Dezembro tá passando, o ano quase no fim"
+  ],
+  [
+   62.82,
+   66.34,
+   "Mas a Tua misericórdia nunca acaba pra mim"
+  ],
+  [
+   66.34,
+   69.74,
+   "Eu entrego esse sábado inteiro na Tua mão"
+  ],
+  [
+   69.74,
+   73.94,
+   "Começa em Ti, termina em Ti, essa é a minha oração"
+  ],
+  [
+   75.08,
+   77.8,
+   "Hoje é sábado e eu começo em Ti"
+  ],
+  [
+   77.8,
+   84.76,
+   "Antes de qualquer descanso, eu vim Te agradecer aqui"
+  ],
+  [
+   86.02,
+   87.9,
+   "Bom dia. Escreve amém"
+  ]
+ ],
+ "clipes_longos": [
+  "producao/clipes_proprios/7301454925232426272.mp4",
+  "producao/clipes_proprios/7511497930369584430.mp4",
+  "producao/clipes_proprios/7631654096545598752.mp4",
+  "producao/clipes_proprios/7648236401204448529.mp4",
+  "producao/clipes_proprios/7600130324143770903.mp4",
+  "producao/clipes_proprios/7208645668641180934.mp4",
+  "producao/clipes_proprios/7648346876789411093.mp4",
+  "producao/clipes_proprios/7639225573704846622.mp4"
+ ],
+ "buscas": [],
+ "legenda": "Hoje é sábado, 5 de dezembro. 🙏\nComeça em Ti, termina em Ti. Antes de descansar, agradece.\n\nBom dia! Escreve AMÉM.\n🎵 Começa em Ti",
+ "hashtags": [
+  "#oracaodamanha",
+  "#sabado",
+  "#trapgospel",
+  "#fe",
+  "#aindadepe"
+ ],
+ "fonte": "musica",
+ "versos": [
+  [
+   0.52,
+   5.12,
+   "Hoje é sábado, cinco de dezembro"
+  ],
+  [
+   5.12,
+   16.2,
+   "Hoje é sábado e eu começo em Ti\nAntes de qualquer descanso, eu vim Te agradecer aqui"
+  ],
+  [
+   17.76,
+   24.76,
+   "A semana foi corrida, mas Tu foi meu chão\nCada dia que eu caí, Tu me estendeu a mão"
+  ],
+  [
+   24.76,
+   32.0,
+   "Obrigado pela casa, pelo sono, pelo pão\nPelo abraço de quem amo, pela Tua proteção"
+  ],
+  [
+   32.0,
+   38.62,
+   "Hoje eu quero estar com quem Tu me deu\nDesligar o celular e lembrar quem é Teu"
+  ],
+  [
+   38.62,
+   45.62,
+   "Que a mesa seja cheia de riso e de paz\nQue a briga fique pra trás e o perdão venha mais"
+  ],
+  [
+   45.62,
+   52.38,
+   "Quem tá trabalhando hoje, Senhor, dá força e alegria\nQuem tá sozinho em casa, faz companhia"
+  ],
+  [
+   52.38,
+   59.08,
+   "Quem tá no hospital, visita esse quarto agora\nQuem tá longe de Ti, que volte sem demora"
+  ],
+  [
+   59.08,
+   66.34,
+   "Dezembro tá passando, o ano quase no fim\nMas a Tua misericórdia nunca acaba pra mim"
+  ],
+  [
+   66.34,
+   73.94,
+   "Eu entrego esse sábado inteiro na Tua mão\nComeça em Ti, termina em Ti, essa é a minha oração"
+  ],
+  [
+   75.08,
+   84.76,
+   "Hoje é sábado e eu começo em Ti\nAntes de qualquer descanso, eu vim Te agradecer aqui"
+  ],
+  [
+   86.02,
+   87.9,
+   "Bom dia. Escreve amém"
+  ]
+ ]
+}

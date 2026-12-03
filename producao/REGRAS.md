@@ -157,3 +157,4 @@ Aprendidas na revisão de 05/11/2026 do lote 015–024 (nota média ~7,4, veredi
 - O downloader do UseSuno foi descontinuado e o Suno bloqueia o áudio sem login (audio_url "forbidden", cdn1 403).
 - Fluxo novo: o dono baixa o MP3 no Suno (menu … → Download → MP3) e manda o arquivo (anexo no chat ou Google Drive).
 - Voz: a partir de 3/12 o dono quer voz mais grossa (deep baritone, low register) no estilo novo.
+- ElevenLabs Music funciona: o dono manda o link público (elevenlabs.io/music/songs/ID) e o áudio é capturado da própria página (Playwright, script scratchpad/elcap.js: abre, clica Play e salva a resposta audio/mp4).

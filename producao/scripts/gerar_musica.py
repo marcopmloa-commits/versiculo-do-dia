@@ -187,6 +187,7 @@ window.desenhar = async (c) => {
     box.style.display = "none"; vs.style.display = c.versos ? "flex" : "none";
     vs.innerHTML = ""; const linhas = (c.versos || "").split(String.fromCharCode(10)).map(t => { const d = document.createElement("div"); d.textContent = t; d.style.whiteSpace = "nowrap"; d.style.display = "inline-block"; vs.appendChild(d); return d; });
     vs.style.flexDirection = "column";
+    await document.fonts.load('600 60px M', c.versos || 'a');   // Montserrat carregada antes de medir
     let tam = c.capa ? 70 : 58; vs.style.fontSize = tam + "px";   // cada verso numa linha só
     // área segura do TikTok (24/11): à direita ficam os botões (perfil, curtir) -> texto até x=900
     while (linhas.some(d => d.offsetWidth > 830) && tam > 40) { tam -= 2; vs.style.fontSize = tam + "px"; }

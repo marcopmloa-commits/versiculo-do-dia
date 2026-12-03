@@ -161,3 +161,4 @@ Aprendidas na revisão de 05/11/2026 do lote 015–024 (nota média ~7,4, veredi
 - ElevenLabs: tudo num campo só (descrição do estilo + "Sing these exact lyrics in Brazilian Portuguese:" + letra).
 - Estilo preferido do dono (3/12): o do "Acalma o Mar" = calm uplifting Christian pop with soft trap beat, 120 BPM, major key, deep 808, soft bright piano, warm pads, solo deep baritone male voice, husky and warm, sung gently, peaceful hopeful mood. Usar como base das próximas.
 - Pedir ao dono duração de ~2 min no ElevenLabs (o padrão saiu com 60 s).
+- Duração no ElevenLabs: o dono escolhe 1 min 15 s (2 min gasta muito crédito). Letras curtas: refrão 4 linhas + verso 4 linhas + refrão + encerramento (~14 linhas).

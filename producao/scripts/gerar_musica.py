@@ -158,13 +158,15 @@ PAGINA = """<!doctype html><html><head><meta charset="utf-8"><style>
 @font-face { font-family: F; font-weight: 600; src: url("file://%(fontes)s/fraunces-latin-ext-600.woff2"); unicode-range: U+0100-024F; }
 @font-face { font-family: F; font-weight: 500; src: url("file://%(fontes)s/fraunces-latin-500.woff2"); }
 @font-face { font-family: F; font-weight: 500; src: url("file://%(fontes)s/fraunces-latin-ext-500.woff2"); unicode-range: U+0100-024F; }
+@font-face { font-family: M; font-weight: 100 900; src: url("file://%(fontes)s/montserrat-latin.woff2"); }
+@font-face { font-family: M; font-weight: 100 900; src: url("file://%(fontes)s/montserrat-latin-ext.woff2"); unicode-range: U+0100-024F; }
 html,body{margin:0;width:1080px;height:1920px;background:transparent;overflow:hidden;font-family:F,serif;color:#fff}
 #grande{position:absolute;left:60px;right:60px;top:780px;height:200px;display:flex;align-items:center;justify-content:center;
   font-weight:600;letter-spacing:.24em;text-transform:uppercase;white-space:nowrap;
   text-shadow:0 0 30px rgba(255,236,200,.55),0 4px 18px rgba(0,0,0,.45)}
-#versos{position:absolute;left:0;right:0;top:700px;height:520px;padding:0 180px 0 70px;box-sizing:border-box;
+#versos{font-family:M,sans-serif;position:absolute;left:0;right:0;top:700px;height:520px;padding:0 180px 0 70px;box-sizing:border-box;
   background:radial-gradient(ellipse 75%% 42%% at 50%% 50%%, rgba(0,0,0,.55), rgba(0,0,0,0) 85%%);display:none;align-items:center;justify-content:center;text-align:center;
-  font-weight:500;line-height:1.3;white-space:pre-line;text-wrap:balance;letter-spacing:.01em;
+  font-weight:600;line-height:1.3;white-space:pre-line;text-wrap:balance;letter-spacing:0;
   text-shadow:0 2px 6px rgba(0,0,0,.9),0 0 28px rgba(0,0,0,.6)}
 #marca{position:absolute;left:0;right:0;top:1000px;text-align:center;opacity:.85}
 #marca svg{display:block;margin:0 auto 8px}

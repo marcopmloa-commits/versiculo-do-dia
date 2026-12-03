@@ -144,3 +144,10 @@ Aprendidas na revisão de 05/11/2026 do lote 015–024 (nota média ~7,4, veredi
 - Cenas de trânsito/estrada/cidade com carros: cor bem saturada (sufixo "!sat" em clipes_longos usa a GRADE original).
 - Cada vídeo usa um estilo só de imagem (só trânsito, ou só pôr do sol/mar, etc.). Não misturar estilos no mesmo vídeo.
 - O que se mistura é a sequência de POSTAGENS: alternar estilos entre um post e o seguinte (ex.: pôr do sol → trânsito → mar).
+
+## Estilo novo (3/12/2026, pedido do dono, referência @alemdo.beat "Nada Vai Me Parar")
+- Som: trap pop cristão motivacional, tom MAIOR, ~140 BPM, 808 bem grave, piano e pads brilhantes, voz masculina CANTADA (não rap), média-grave, sem coral, refrão de hino de vitória.
+- Style: uplifting christian trap pop, anthemic, 140 bpm, major key, heavy 808 sub bass, punchy drums, bright piano, warm synth pads, male melodic vocals, mid-low voice, confident, motivational, victorious, catchy hook, polished loud mix, single lead vocal, no backing vocals, brazilian portuguese
+- Exclude: choir, gospel choir, backing vocals, harmonies, stacked vocals, female vocals, falsetto, rap, dark, sad, melancholic, minor key, orchestra, ballad, hymn, lo-fi
+- Letras: frases curtas, declarações de fé/vitória em 1ª pessoa, refrão marcante.
+- Texto no vídeo: fonte Montserrat (semibold), 2 versos por vez.

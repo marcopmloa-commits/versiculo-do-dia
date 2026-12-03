@@ -142,4 +142,5 @@ Aprendidas na revisão de 05/11/2026 do lote 015–024 (nota média ~7,4, veredi
 
 ## Clipes de trânsito (3/12/2026, pedido do dono)
 - Cenas de trânsito/estrada/cidade com carros: cor bem saturada (sufixo "!sat" em clipes_longos usa a GRADE original).
-- Misturar a ordem dos clipes (não agrupar por tipo).
+- Cada vídeo usa um estilo só de imagem (só trânsito, ou só pôr do sol/mar, etc.). Não misturar estilos no mesmo vídeo.
+- O que se mistura é a sequência de POSTAGENS: alternar estilos entre um post e o seguinte (ex.: pôr do sol → trânsito → mar).

@@ -158,3 +158,6 @@ Aprendidas na revisão de 05/11/2026 do lote 015–024 (nota média ~7,4, veredi
 - Fluxo novo: o dono baixa o MP3 no Suno (menu … → Download → MP3) e manda o arquivo (anexo no chat ou Google Drive).
 - Voz: a partir de 3/12 o dono quer voz mais grossa (deep baritone, low register) no estilo novo.
 - ElevenLabs Music funciona: o dono manda o link público (elevenlabs.io/music/songs/ID) e o áudio é capturado da própria página (Playwright, script scratchpad/elcap.js: abre, clica Play e salva a resposta audio/mp4).
+- ElevenLabs: tudo num campo só (descrição do estilo + "Sing these exact lyrics in Brazilian Portuguese:" + letra).
+- Estilo preferido do dono (3/12): o do "Acalma o Mar" = calm uplifting Christian pop with soft trap beat, 120 BPM, major key, deep 808, soft bright piano, warm pads, solo deep baritone male voice, husky and warm, sung gently, peaceful hopeful mood. Usar como base das próximas.
+- Pedir ao dono duração de ~2 min no ElevenLabs (o padrão saiu com 60 s).

@@ -1,0 +1,200 @@
+{
+ "musica": "musicas/121-domingo-de-agradecer.mp3",
+ "trechos": [
+  [
+   0,
+   59.9
+  ]
+ ],
+ "referencia": "Ainda de Pé",
+ "titulo": "121-domingo-de-agradecer",
+ "so_letra": true,
+ "substituir": [
+  [
+   0.0,
+   2.14,
+   "Hoje é domingo, seis de dezembro"
+  ],
+  [
+   2.14,
+   4.42,
+   "Domingo é dia de agradecer"
+  ],
+  [
+   4.42,
+   6.2,
+   "Domingo é dia de renascer"
+  ],
+  [
+   6.2,
+   8.06,
+   "Antes do culto, antes do pão"
+  ],
+  [
+   8.58,
+   10.42,
+   "Eu Te entrego o meu coração"
+  ],
+  [
+   10.42,
+   15.28,
+   "O sol nasceu e Tu tava aqui"
+  ],
+  [
+   16.08,
+   18.84,
+   "Cada semana Tu cuidou de mim"
+  ],
+  [
+   18.84,
+   22.24,
+   "Eu tropecei, mas não fiquei no chão"
+  ],
+  [
+   23.18,
+   25.5,
+   "Porque Tua graça segurou minha mão"
+  ],
+  [
+   25.5,
+   27.68,
+   "Hoje eu canto mais alto que a dor"
+  ],
+  [
+   28.24,
+   30.06,
+   "Hoje eu canto pro meu Salvador"
+  ],
+  [
+   30.06,
+   32.24,
+   "Domingo é dia de agradecer"
+  ],
+  [
+   32.24,
+   34.58,
+   "Domingo é dia de renascer"
+  ],
+  [
+   34.58,
+   38.68,
+   "Abençoa a mesa e quem vai sentar"
+  ],
+  [
+   38.68,
+   40.46,
+   "Quem tá longe, Senhor, traz de volta ao lar"
+  ],
+  [
+   40.46,
+   42.18,
+   "Quem tá doente, toca com poder"
+  ],
+  [
+   42.18,
+   43.84,
+   "Que essa semana seja de vencer"
+  ],
+  [
+   43.84,
+   45.6,
+   "Dia do Senhor, dia de louvor"
+  ],
+  [
+   45.6,
+   47.22,
+   "Tudo que eu sou é por Teu amor"
+  ],
+  [
+   47.22,
+   49.06,
+   "Domingo é dia de agradecer"
+  ],
+  [
+   49.06,
+   50.66,
+   "Eu Te entrego o meu coração"
+  ],
+  [
+   50.66,
+   52.84,
+   "Bom domingo! Escreve amém"
+  ]
+ ],
+ "clipes_longos": [
+  "producao/clipes_4k/147629.mp4",
+  "producao/clipes_4k/147625.mp4"
+ ],
+ "buscas": [],
+ "legenda": "Hoje é domingo, 6 de dezembro. 🙏\nDomingo é dia de agradecer e de renascer.\n\nBom domingo! Escreve AMÉM.\n🎵 Domingo de Agradecer",
+ "hashtags": [
+  "#domingo",
+  "#oracaodamanha",
+  "#musicacrista",
+  "#fe",
+  "#aindadepe"
+ ],
+ "fonte": "musica",
+ "versos": [
+  [
+   0.0,
+   2.14,
+   "Hoje é domingo, seis de dezembro"
+  ],
+  [
+   2.14,
+   6.2,
+   "Domingo é dia de agradecer\nDomingo é dia de renascer"
+  ],
+  [
+   6.2,
+   10.42,
+   "Antes do culto, antes do pão\nEu Te entrego o meu coração"
+  ],
+  [
+   10.42,
+   18.84,
+   "O sol nasceu e Tu tava aqui\nCada semana Tu cuidou de mim"
+  ],
+  [
+   18.84,
+   25.5,
+   "Eu tropecei, mas não fiquei no chão\nPorque Tua graça segurou minha mão"
+  ],
+  [
+   25.5,
+   30.06,
+   "Hoje eu canto mais alto que a dor\nHoje eu canto pro meu Salvador"
+  ],
+  [
+   30.06,
+   34.58,
+   "Domingo é dia de agradecer\nDomingo é dia de renascer"
+  ],
+  [
+   34.58,
+   40.46,
+   "Abençoa a mesa e quem vai sentar\nQuem tá longe, Senhor, traz de volta ao lar"
+  ],
+  [
+   40.46,
+   43.84,
+   "Quem tá doente, toca com poder\nQue essa semana seja de vencer"
+  ],
+  [
+   43.84,
+   47.22,
+   "Dia do Senhor, dia de louvor\nTudo que eu sou é por Teu amor"
+  ],
+  [
+   47.22,
+   50.66,
+   "Domingo é dia de agradecer\nEu Te entrego o meu coração"
+  ],
+  [
+   50.66,
+   52.84,
+   "Bom domingo! Escreve amém"
+  ]
+ ]
+}

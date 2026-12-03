@@ -1,0 +1,169 @@
+{
+ "musica": "musicas/123-acalma-o-mar.mp3",
+ "trechos": [
+  [
+   0,
+   59.9
+  ]
+ ],
+ "referencia": "Ainda de Pé",
+ "titulo": "123-acalma-o-mar",
+ "so_letra": true,
+ "substituir": [
+  [
+   0.0,
+   3.94,
+   "O vento veio forte, a onda subiu"
+  ],
+  [
+   4.44,
+   7.94,
+   "Os discípulos gritaram, Jesus dormiu"
+  ],
+  [
+   7.94,
+   12.7,
+   "Mas bastou uma palavra: \"Acalma-te, emudece\""
+  ],
+  [
+   12.7,
+   15.94,
+   "E o mar ficou em paz, como hoje me acontece"
+  ],
+  [
+   16.36,
+   19.98,
+   "Minha mente era tempestade, agora é calmaria"
+  ],
+  [
+   19.98,
+   23.88,
+   "Tua paz chegou de noite e ficou até o dia"
+  ],
+  [
+   24.47,
+   27.8,
+   "Ele acalma o mar, Ele acalma o mar"
+  ],
+  [
+   27.8,
+   31.86,
+   "A mesma voz que fez o céu manda a tempestade parar"
+  ],
+  [
+   31.86,
+   35.12,
+   "Se o barco balançar, eu não vou temer"
+  ],
+  [
+   35.72,
+   38.48,
+   "Pode deitar a cabeça, pode descansar"
+  ],
+  [
+   40.28,
+   42.62,
+   "O Mestre tá contigo, Ele vai te guardar"
+  ],
+  [
+   42.62,
+   45.12,
+   "Amanhã é segunda, mas hoje é paz"
+  ],
+  [
+   45.12,
+   47.88,
+   "O que te tirou o sono, Ele resolve e faz"
+  ],
+  [
+   47.88,
+   49.7,
+   "Boa noite, Senhor, eu durmo em Ti"
+  ],
+  [
+   49.7,
+   51.64,
+   "O mar tá calmo porque Tu tá aqui"
+  ],
+  [
+   51.64,
+   53.6,
+   "Ele acalma o mar, Ele acalma o mar"
+  ],
+  [
+   53.6,
+   55.68,
+   "Quem tá no meu barco nunca vai me perder"
+  ],
+  [
+   55.68,
+   58.04,
+   "Boa noite. Escreve amém"
+  ]
+ ],
+ "clipes_longos": [
+  "producao/clipes_proprios/7119977761762004229.mp4",
+  "producao/clipes_proprios/7710284360611597590.mp4",
+  "producao/clipes_proprios/7532772662381235487.mp4",
+  "producao/clipes_proprios/7648253910414642440.mp4",
+  "producao/clipes_proprios/7424543758001147168.mp4",
+  "producao/clipes_proprios/7692091407560887566.mp4"
+ ],
+ "buscas": [],
+ "legenda": "Ele acalma o mar. 🌙🌊\nA mesma voz que fez o céu manda a tempestade parar.\n\nBoa noite! Escreve AMÉM.\n🎵 Acalma o Mar",
+ "hashtags": [
+  "#boanoite",
+  "#jesusacalmaomar",
+  "#musicacrista",
+  "#fe",
+  "#aindadepe"
+ ],
+ "fonte": "musica",
+ "versos": [
+  [
+   0.0,
+   7.94,
+   "O vento veio forte, a onda subiu\nOs discípulos gritaram, Jesus dormiu"
+  ],
+  [
+   7.94,
+   15.94,
+   "Mas bastou uma palavra: \"Acalma-te, emudece\"\nE o mar ficou em paz, como hoje me acontece"
+  ],
+  [
+   16.36,
+   23.88,
+   "Minha mente era tempestade, agora é calmaria\nTua paz chegou de noite e ficou até o dia"
+  ],
+  [
+   24.47,
+   31.86,
+   "Ele acalma o mar, Ele acalma o mar\nA mesma voz que fez o céu manda a tempestade parar"
+  ],
+  [
+   31.86,
+   38.48,
+   "Se o barco balançar, eu não vou temer\nPode deitar a cabeça, pode descansar"
+  ],
+  [
+   40.28,
+   45.12,
+   "O Mestre tá contigo, Ele vai te guardar\nAmanhã é segunda, mas hoje é paz"
+  ],
+  [
+   45.12,
+   49.7,
+   "O que te tirou o sono, Ele resolve e faz\nBoa noite, Senhor, eu durmo em Ti"
+  ],
+  [
+   49.7,
+   53.6,
+   "O mar tá calmo porque Tu tá aqui\nEle acalma o mar, Ele acalma o mar"
+  ],
+  [
+   53.6,
+   58.04,
+   "Quem tá no meu barco nunca vai me perder\nBoa noite. Escreve amém"
+  ]
+ ]
+}

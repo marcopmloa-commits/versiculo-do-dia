@@ -151,3 +151,4 @@ Aprendidas na revisão de 05/11/2026 do lote 015–024 (nota média ~7,4, veredi
 - Exclude: choir, gospel choir, backing vocals, harmonies, stacked vocals, female vocals, falsetto, rap, dark, sad, melancholic, minor key, orchestra, ballad, hymn, lo-fi
 - Letras: frases curtas, declarações de fé/vitória em 1ª pessoa, refrão marcante.
 - Texto no vídeo: fonte Montserrat (semibold), 2 versos por vez.
+- O Suno do dono NÃO tem o campo Exclude: colocar os "no ..." no fim do próprio Style (no choir, no backing vocals, no female vocals, no rap, no sad mood).

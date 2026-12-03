@@ -152,3 +152,8 @@ Aprendidas na revisão de 05/11/2026 do lote 015–024 (nota média ~7,4, veredi
 - Letras: frases curtas, declarações de fé/vitória em 1ª pessoa, refrão marcante.
 - Texto no vídeo: fonte Montserrat (semibold), 2 versos por vez.
 - O Suno do dono NÃO tem o campo Exclude: colocar os "no ..." no fim do próprio Style (no choir, no backing vocals, no female vocals, no rap, no sad mood).
+
+## Download das músicas (3/12/2026)
+- O downloader do UseSuno foi descontinuado e o Suno bloqueia o áudio sem login (audio_url "forbidden", cdn1 403).
+- Fluxo novo: o dono baixa o MP3 no Suno (menu … → Download → MP3) e manda o arquivo (anexo no chat ou Google Drive).
+- Voz: a partir de 3/12 o dono quer voz mais grossa (deep baritone, low register) no estilo novo.

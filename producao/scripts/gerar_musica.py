@@ -330,14 +330,15 @@ def gerar(cfg_path):
     if cfg.get("clipes_longos"):   # formato novo (23/11): poucos clipes 4K, cada um inteiro numa cena longa, sem cortes
         plano, t = [], 0.0
         for f in cfg["clipes_longos"]:
+            sat = f.endswith("!sat"); f = f[:-4] if sat else f   # "!sat": cor bem saturada (trânsito, pedido do dono 3/12)
             f, _, ini_c = f.partition("@")   # "arquivo.mp4@55" começa o clipe no segundo 55
             ini_c = float(ini_c or 0.3)
             f = f if os.path.isabs(f) else os.path.join(RAIZ, f)
             d = float(sh("ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", f, capture_output=True, text=True).stdout)
             if t >= dur: break
-            usa = min(d - ini_c - 0.3, dur - t + 0.1); plano.append(("px-" + os.path.splitext(os.path.basename(f))[0], f, ini_c, usa)); t += usa
+            usa = min(d - ini_c - 0.3, dur - t + 0.1); plano.append(("px-" + os.path.splitext(os.path.basename(f))[0], f, ini_c, usa, sat)); t += usa
         if t < dur: raise SystemExit(f"clipes_longos cobrem só {t:.1f}s de {dur:.1f}s")
-        fontes = [(v, f, "longo") for v, f, _, _ in plano]; segs = plano
+        fontes = [(v, f, "longo") for v, f, _, _, _ in plano]; segs = plano
     elif cfg.get("clipes_locais"):   # vídeos fornecidos pelo dono: corta cada um em pedaços de 1 cena, intercalados
         porfile = []
         for f in cfg["clipes_locais"]:
@@ -371,12 +372,12 @@ def gerar(cfg_path):
     if not fontes: raise SystemExit("nenhum clipe encontrado")
     partes = []
     if cfg.get("clipes_longos"):
-        for k, (vid, f, ini, t) in enumerate(segs):
+        for k, (vid, f, ini, t, sat) in enumerate(segs):
             out = os.path.join(tmp, f"c{k:02d}.mp4"); nq = int(t * FPS)
             sh("ffmpeg", "-y", "-loglevel", "error", "-ss", f"{ini:.2f}", "-t", f"{t:.3f}", "-i", f, "-an",
                "-vf", f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},"
                       f"zoompan=z='1+{0.06 / max(nq, 1):.7f}*on':d=1:s={W}x{H}:fps={FPS},"
-                      f"{cfg.get('grade') or GRADE_4K},format=yuv420p", "-r", str(FPS), out)
+                      f"{GRADE if sat else (cfg.get('grade') or GRADE_4K)},format=yuv420p", "-r", str(FPS), out)
             partes.append(out)
         n = 0
     for k in range(n):

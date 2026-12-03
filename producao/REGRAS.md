@@ -139,3 +139,7 @@ Aprendidas na revisão de 05/11/2026 do lote 015–024 (nota média ~7,4, veredi
 ## Horários a partir de 2/12/2026 (teste, aprovado pelo dono em 1/12)
 - 3 por dia: **5h** (oração do dia), **16h** (melhor resultado em 24/11) e **20h** (BRT). Em UTC: 08:00, 19:00 e 23:00.
 - Letras: batida mais rápida (~165 BPM), primeira linha = versículo famoso ou frase "Se você…", refrão curto só 2 vezes, versos longos e corridos, voz grave sem coral.
+
+## Clipes de trânsito (3/12/2026, pedido do dono)
+- Cenas de trânsito/estrada/cidade com carros: cor bem saturada (sufixo "!sat" em clipes_longos usa a GRADE original).
+- Misturar a ordem dos clipes (não agrupar por tipo).

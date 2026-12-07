@@ -163,3 +163,4 @@ Aprendidas na revisão de 05/11/2026 do lote 015–024 (nota média ~7,4, veredi
 - Pedir ao dono duração de ~2 min no ElevenLabs (o padrão saiu com 60 s).
 - Duração no ElevenLabs: o dono escolhe 1 min 15 s (2 min gasta muito crédito). Letras curtas: refrão 4 linhas + verso 4 linhas + refrão + encerramento (~14 linhas).
 - Texto maior (7/12): versos 68 px, primeira tela 80 px, mínimo 48 px antes de quebrar linha.
+- Clipes do dono podem ser repetidos entre vídeos (dono, 7/12).

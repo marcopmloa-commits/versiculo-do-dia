@@ -188,9 +188,9 @@ window.desenhar = async (c) => {
     vs.innerHTML = ""; const linhas = (c.versos || "").split(String.fromCharCode(10)).map(t => { const d = document.createElement("div"); d.textContent = t; d.style.whiteSpace = "nowrap"; d.style.display = "inline-block"; vs.appendChild(d); return d; });
     vs.style.flexDirection = "column";
     await document.fonts.load('600 60px M', c.versos || 'a');   // Montserrat carregada antes de medir
-    let tam = c.capa ? 70 : 58; vs.style.fontSize = tam + "px";   // cada verso numa linha só
+    let tam = c.capa ? 80 : 68; vs.style.fontSize = tam + "px";   // letra maior (pedido do dono, 7/12)   // cada verso numa linha só
     // área segura do TikTok (24/11): à direita ficam os botões (perfil, curtir) -> texto até x=900
-    while (linhas.some(d => d.offsetWidth > 830) && tam > 40) { tam -= 2; vs.style.fontSize = tam + "px"; }
+    while (linhas.some(d => d.offsetWidth > 830) && tam > 48) { tam -= 2; vs.style.fontSize = tam + "px"; }
     linhas.forEach(d => { if (d.offsetWidth > 830) { d.style.whiteSpace = "normal"; d.style.display = "block"; d.style.maxWidth = "830px"; } });   // só quebra o verso que não cabe
     vs.style.opacity = c.entrada ? .4 : 1; vs.style.filter = c.entrada ? "blur(3px)" : "none";
     marca.style.display = "block"; marca.style.top = "270px"; return;   // abaixo da barra de busca do TikTok (24/11)   // logo + "Ainda de Pé" sempre no alto (pedido do dono, 23/11)

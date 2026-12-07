@@ -1,0 +1,118 @@
+{
+ "musica": "musicas/127-terca-8-de-dezembro.mp3",
+ "trechos": [
+  [
+   15.3,
+   69.5
+  ]
+ ],
+ "referencia": "Ainda de Pé",
+ "titulo": "127-terca-8-de-dezembro",
+ "so_letra": true,
+ "substituir": [
+  [
+   0.5,
+   4.72,
+   "Hoje é terça e eu agradeço, Pai"
+  ],
+  [
+   4.72,
+   8.54,
+   "Pelo ar que entra e pela dor que sai"
+  ],
+  [
+   9.03,
+   12.6,
+   "Mais um dia de graça que eu não mereci"
+  ],
+  [
+   12.6,
+   16.44,
+   "Obrigado, Senhor, por eu estar aqui"
+  ],
+  [
+   16.44,
+   20.5,
+   "Quem tá doente, Senhor, estende a Tua mão"
+  ],
+  [
+   20.5,
+   24.34,
+   "Quem tá sem esperança, toca o coração"
+  ],
+  [
+   24.97,
+   28.68,
+   "Quem acordou sozinho, faz companhia"
+  ],
+  [
+   28.68,
+   32.54,
+   "Que a Tua paz nos guie durante o dia"
+  ],
+  [
+   40.66,
+   44.68,
+   "Hoje é terça e eu agradeço, Pai"
+  ],
+  [
+   44.68,
+   48.5,
+   "Obrigado, Senhor, por eu estar aqui"
+  ],
+  [
+   49.78,
+   52.4,
+   "Bom dia. Escreve amém"
+  ]
+ ],
+ "clipes_longos": [
+  "producao/clipes_proprios/7664234312518159637.mp4",
+  "producao/clipes_proprios/7472923935781260574.mp4",
+  "producao/clipes_proprios/7715204701955837198.mp4",
+  "producao/clipes_proprios/7523496170082159890.mp4",
+  "producao/clipes_proprios/7687235462527765774.mp4"
+ ],
+ "buscas": [],
+ "legenda": "Hoje é terça-feira, 8 de dezembro. 🙏\nMais um dia de graça que eu não mereci. Obrigado, Senhor.\n\nBom dia! Escreve AMÉM.\n🎵 Terça de Graça",
+ "hashtags": [
+  "#oracaodamanha",
+  "#terca",
+  "#musicacrista",
+  "#fe",
+  "#aindadepe"
+ ],
+ "fonte": "musica",
+ "versos": [
+  [
+   0.5,
+   8.54,
+   "Hoje é terça e eu agradeço, Pai\nPelo ar que entra e pela dor que sai"
+  ],
+  [
+   9.03,
+   16.44,
+   "Mais um dia de graça que eu não mereci\nObrigado, Senhor, por eu estar aqui"
+  ],
+  [
+   16.44,
+   24.34,
+   "Quem tá doente, Senhor, estende a Tua mão\nQuem tá sem esperança, toca o coração"
+  ],
+  [
+   24.97,
+   32.54,
+   "Quem acordou sozinho, faz companhia\nQue a Tua paz nos guie durante o dia"
+  ],
+  [
+   40.66,
+   48.5,
+   "Hoje é terça e eu agradeço, Pai\nObrigado, Senhor, por eu estar aqui"
+  ],
+  [
+   49.78,
+   52.4,
+   "Bom dia. Escreve amém"
+  ]
+ ]
+}

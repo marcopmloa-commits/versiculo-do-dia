@@ -1,0 +1,116 @@
+{
+ "musica": "musicas/126-em-paz-me-deito.mp3",
+ "trechos": [
+  [
+   6.4,
+   69.0
+  ]
+ ],
+ "referencia": "Ainda de Pé",
+ "titulo": "126-em-paz-me-deito",
+ "so_letra": true,
+ "substituir": [
+  [
+   0.46,
+   4.58,
+   "Em paz me deito e logo pego no sono"
+  ],
+  [
+   4.58,
+   8.56,
+   "Porque só Tu, Senhor, me faz habitar seguro"
+  ],
+  [
+   9.24,
+   12.94,
+   "A noite chegou, mas eu não tenho medo"
+  ],
+  [
+   12.94,
+   17.28,
+   "Quem guarda a minha vida nunca dorme cedo"
+  ],
+  [
+   17.88,
+   21.98,
+   "Salmo quatro, verso oito, eu falo antes de deitar"
+  ],
+  [
+   21.98,
+   26.2,
+   "O dia foi pesado, mas eu vim Te entregar"
+  ],
+  [
+   26.2,
+   31.0,
+   "Perdoa o que eu errei, cuida de quem eu amo"
+  ],
+  [
+   31.0,
+   35.26,
+   "Amanhã é Teu também, é Teu cada plano"
+  ],
+  [
+   42.1,
+   46.34,
+   "Em paz me deito e logo pego no sono"
+  ],
+  [
+   46.34,
+   51.86,
+   "Porque só Tu, Senhor, me faz habitar seguro"
+  ],
+  [
+   57.2,
+   59.86,
+   "Boa noite. Escreve amém"
+  ]
+ ],
+ "clipes_longos": [
+  "producao/clipes_4k/184633.mp4",
+  "producao/clipes_4k/127995.mp4",
+  "producao/clipes_4k/68747.mp4"
+ ],
+ "buscas": [],
+ "legenda": "“Em paz me deito e logo pego no sono, porque só Tu, Senhor, me fazes habitar em segurança.” Salmos 4:8 🌙🙏\n\nBoa noite! Escreve AMÉM.\n🎵 Em Paz Me Deito",
+ "hashtags": [
+  "#salmo4",
+  "#boanoite",
+  "#musicacrista",
+  "#fe",
+  "#aindadepe"
+ ],
+ "fonte": "musica",
+ "versos": [
+  [
+   0.46,
+   8.56,
+   "Em paz me deito e logo pego no sono\nPorque só Tu, Senhor, me faz habitar seguro"
+  ],
+  [
+   9.24,
+   17.28,
+   "A noite chegou, mas eu não tenho medo\nQuem guarda a minha vida nunca dorme cedo"
+  ],
+  [
+   17.88,
+   26.2,
+   "Salmo quatro, verso oito, eu falo antes de deitar\nO dia foi pesado, mas eu vim Te entregar"
+  ],
+  [
+   26.2,
+   35.26,
+   "Perdoa o que eu errei, cuida de quem eu amo\nAmanhã é Teu também, é Teu cada plano"
+  ],
+  [
+   42.1,
+   51.86,
+   "Em paz me deito e logo pego no sono\nPorque só Tu, Senhor, me faz habitar seguro"
+  ],
+  [
+   57.2,
+   59.86,
+   "Boa noite. Escreve amém"
+  ]
+ ]
+}

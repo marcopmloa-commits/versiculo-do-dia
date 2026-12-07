@@ -1,0 +1,127 @@
+{
+ "musica": "musicas/124-segunda-7-de-dezembro.mp3",
+ "trechos": [
+  [
+   3.0,
+   69.5
+  ]
+ ],
+ "referencia": "Ainda de Pé",
+ "titulo": "124-segunda-7-de-dezembro",
+ "so_letra": true,
+ "substituir": [
+  [
+   0.48,
+   3.02,
+   "Hoje é segunda-feira, sete de dezembro"
+  ],
+  [
+   4.58,
+   8.32,
+   "Hoje é segunda e eu começo em Ti"
+  ],
+  [
+   8.88,
+   12.24,
+   "Tudo que eu tenho, Senhor, eu entrego aqui"
+  ],
+  [
+   12.84,
+   16.32,
+   "Vai na minha frente, abre o meu caminho"
+  ],
+  [
+   16.82,
+   20.64,
+   "Com Você do lado eu nunca tô sozinho"
+  ],
+  [
+   29.48,
+   32.52,
+   "Abençoa o trabalho, abençoa o meu lar"
+  ],
+  [
+   32.52,
+   36.52,
+   "Quem sai de casa agora, Tu vai guardar"
+  ],
+  [
+   36.52,
+   40.16,
+   "Que essa semana seja de paz e de vitória"
+  ],
+  [
+   40.86,
+   44.84,
+   "Tudo que eu fizer, Senhor, seja pra Tua glória"
+  ],
+  [
+   46.88,
+   55.76,
+   "Hoje é segunda e eu começo em Ti"
+  ],
+  [
+   55.76,
+   60.6,
+   "Com Você do lado eu nunca tô sozinho"
+  ],
+  [
+   62.32,
+   64.52,
+   "Bom dia. Escreve amém"
+  ]
+ ],
+ "clipes_longos": [
+  "producao/clipes_proprios/7481746292608077062.mp4",
+  "producao/clipes_proprios/7354580407754460421.mp4",
+  "producao/clipes_proprios/7631018337820200213.mp4",
+  "producao/clipes_proprios/7374299261195930886.mp4"
+ ],
+ "buscas": [],
+ "legenda": "Hoje é segunda-feira, 7 de dezembro. 🙏\nHoje eu começo em Ti: vai na minha frente, Senhor.\n\nBom dia! Escreve AMÉM.\n🎵 Começo em Ti",
+ "hashtags": [
+  "#oracaodamanha",
+  "#segunda",
+  "#musicacrista",
+  "#fe",
+  "#aindadepe"
+ ],
+ "fonte": "musica",
+ "versos": [
+  [
+   0.48,
+   3.02,
+   "Hoje é segunda-feira, sete de dezembro"
+  ],
+  [
+   4.58,
+   12.24,
+   "Hoje é segunda e eu começo em Ti\nTudo que eu tenho, Senhor, eu entrego aqui"
+  ],
+  [
+   12.84,
+   20.64,
+   "Vai na minha frente, abre o meu caminho\nCom Você do lado eu nunca tô sozinho"
+  ],
+  [
+   29.48,
+   36.52,
+   "Abençoa o trabalho, abençoa o meu lar\nQuem sai de casa agora, Tu vai guardar"
+  ],
+  [
+   36.52,
+   44.84,
+   "Que essa semana seja de paz e de vitória\nTudo que eu fizer, Senhor, seja pra Tua glória"
+  ],
+  [
+   46.88,
+   60.6,
+   "Hoje é segunda e eu começo em Ti\nCom Você do lado eu nunca tô sozinho"
+  ],
+  [
+   62.32,
+   64.52,
+   "Bom dia. Escreve amém"
+  ]
+ ]
+}
